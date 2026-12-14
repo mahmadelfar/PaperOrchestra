@@ -40,3 +40,9 @@ brain/
 
 # Local agent-registry file written by Prismor tooling
 .prismor/
+
+# Agent skill symlinks created by setup.sh (machine-specific absolute paths)
+.claude/skills/
+.cursor/skills/
+.windsurf/skills/
+.agents/skills/
